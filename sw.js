@@ -1,4 +1,4 @@
-const CACHE_NAME = 'al-vibe-fm-v1';
+const CACHE_NAME = 'al-vibe-fm-v2';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
