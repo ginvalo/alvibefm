@@ -1643,6 +1643,11 @@ function attachSwipeRightToClose(targetEl, onClose) {
 attachSwipeRightToClose(document.getElementById('menuPanel'), toggleMenu);
 attachSwipeRightToClose(document.getElementById('top20ModalContent'), closeTop20Modal);
 </script>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js');
+  }
+</script>
 
 </body>
 </html>
